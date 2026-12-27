@@ -41,7 +41,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 2 | `Part_12_2_Java_Module_System` | **Your first module, from code to JAR** | The smallest `module-info.java`, compiling, running and packaging a module, `-p`, `-m` and `-d` | ✅ |
 | 3 | `Part_12_3_Java_Module_System` | **Making modules work together** | `exports` and `requires`, compiling in the right order, running several modules | ✅ |
 | 4 | `Part_12_4_Java_Module_System` | **Choosing what your module shares** | `exports … to`, `requires transitive`, `opens`, open modules | ✅ |
-| 5 | `Part_12_5_Java_Module_System` | **Adding features with services** | `ServiceLoader`, `uses`, `provides … with`, a new provider without recompiling | 🔜 |
+| 5 | `Part_12_5_Java_Module_System` | **Adding features with services** | `ServiceLoader`, `uses`, `provides … with`, a new provider without recompiling | ✅ |
 | 6 | `Part_12_6_Java_Module_System` | **Looking inside any module** | Describing a module with `java` and `jar`, `jdeps`, `jmod`, `jlink` | 🔜 |
 | 7 | `Part_12_7_Java_Module_System` | **Old JAR files in a modular world** | Named, automatic and unnamed modules, automatic names, class path and module path together | 🔜 |
 | 8 | `Part_12_8_Java_Module_System` | **Moving a real application to modules** | Bottom-up and top-down migration, splitting a project, cyclic dependencies | 🔜 |
