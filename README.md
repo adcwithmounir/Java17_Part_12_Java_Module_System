@@ -44,7 +44,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 5 | `Part_12_5_Java_Module_System` | **Adding features with services** | `ServiceLoader`, `uses`, `provides … with`, a new provider without recompiling | ✅ |
 | 6 | `Part_12_6_Java_Module_System` | **Looking inside any module** | Describing a module with `java` and `jar`, `jdeps`, `jmod`, `jlink` | ✅ |
 | 7 | `Part_12_7_Java_Module_System` | **Old JAR files in a modular world** | Named, automatic and unnamed modules, automatic names, class path and module path together | ✅ |
-| 8 | `Part_12_8_Java_Module_System` | **Moving a real application to modules** | Bottom-up and top-down migration, splitting a project, cyclic dependencies | 🔜 |
+| 8 | `Part_12_8_Java_Module_System` | **Moving a real application to modules** | Bottom-up and top-down migration, splitting a project, cyclic dependencies | ✅ |
 | 9 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
 
 > ✅ Available · 🔜 Coming soon — the repo is updated as new videos are released.
