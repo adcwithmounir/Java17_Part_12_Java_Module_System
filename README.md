@@ -39,7 +39,7 @@ All examples are built around the same **streaming-platform project** as the res
 |:-:|---|---|---|:-:|
 | 1 | `Part_12_1_Java_Module_System` | **Why Java needed modules** | What a module is, JAR hell, public but not shared, the modules of the JDK, `getModule` | ✅ |
 | 2 | `Part_12_2_Java_Module_System` | **Your first module, from code to JAR** | The smallest `module-info.java`, compiling, running and packaging a module, `-p`, `-m` and `-d` | ✅ |
-| 3 | `Part_12_3_Java_Module_System` | **Making modules work together** | `exports` and `requires`, compiling in the right order, running several modules | 🔜 |
+| 3 | `Part_12_3_Java_Module_System` | **Making modules work together** | `exports` and `requires`, compiling in the right order, running several modules | ✅ |
 | 4 | `Part_12_4_Java_Module_System` | **Choosing what your module shares** | `exports … to`, `requires transitive`, `opens`, open modules | 🔜 |
 | 5 | `Part_12_5_Java_Module_System` | **Adding features with services** | `ServiceLoader`, `uses`, `provides … with`, a new provider without recompiling | 🔜 |
 | 6 | `Part_12_6_Java_Module_System` | **Looking inside any module** | Describing a module with `java` and `jar`, `jdeps`, `jmod`, `jlink` | 🔜 |
